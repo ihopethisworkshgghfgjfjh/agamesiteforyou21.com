@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="A clean, searchable hub for games, social platforms, streaming services, and discovery.">
+  <title>Playroom — your digital hangout</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10131c;--panel:#191e2a;--panel2:#202737;--text:#f4f6fb;--muted:#a9b2c4;--line:#30394a;--accent:#a9f36b;--purple:#b7a4ff;--radius:20px}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -20%,#34345a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{max-width:1180px;margin:auto;padding:28px 24px 64px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;font-size:1.15rem;letter-spacing:-.04em}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--accent);color:#15200f;font-size:22px}.topnote{color:var(--muted);font-size:.88rem}.hero{padding:68px 0 34px;max-width:780px}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.76rem}.hero h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:.98;letter-spacing:-.075em;margin:14px 0 18px}.hero p{color:var(--muted);font-size:1.08rem;max-width:620px;margin:0}.searchbox{display:flex;gap:10px;margin-top:27px;max-width:700px}.searchbox input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--text);padding:15px 17px;outline:none}.searchbox input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a9f36b24}.searchbox button{border:0;border-radius:14px;padding:0 20px;background:var(--accent);color:#15200f;font-weight:800;cursor:pointer}.searchhint{color:var(--muted);font-size:.82rem;margin-top:9px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:32px 0 15px}.section-head h2{font-size:1.38rem;letter-spacing:-.04em;margin:0}.section-head span{font-size:.86rem;color:var(--muted)}.filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px}.filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:99px;padding:8px 14px;white-space:nowrap;cursor:pointer}.filter[aria-pressed="true"]{background:#a9f36b1a;border-color:#a9f36b80;color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{--card-color:#303956;display:flex;flex-direction:column;min-height:180px;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,var(--card-color),var(--panel) 70%);transition:transform .18s,border-color .18s}.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:#ffffff60;outline:none}.card-top{display:flex;align-items:center;justify-content:space-between}.icon{width:46px;height:46px;border-radius:15px;background:#ffffff16;display:grid;place-items:center;font-size:24px}.arrow{color:#d5d9e3;font-size:1.2rem}.card h3{margin:20px 0 3px;font-size:1.05rem;letter-spacing:-.025em}.card p{margin:0;color:#c3cada;font-size:.88rem}.tag{margin-top:auto;padding-top:16px;color:#c1cada;font-size:.75rem}.empty{display:none;padding:30px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}.notice{margin-top:30px;padding:18px 20px;border:1px solid #b7a4ff55;background:#b7a4ff12;border-radius:16px;color:#d7d0f7;font-size:.9rem}.notice strong{color:#fff}.footer{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer a{text-decoration:underline;text-underline-offset:3px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:52px}}@media(max-width:520px){.shell{padding:20px 16px 42px}.topnote{display:none}.hero{padding-top:45px}.searchbox{flex-direction:column}.searchbox button{padding:14px}.grid{gap:10px}.card{min-height:170px;padding:14px}.footer{display:block}.footer span{display:block;margin-top:6px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Playroom home"><span class="logo" aria-hidden="true">▶</span><span>playroom<span style="color:var(--accent)">.</span></span></a>
+      <span class="topnote">A little corner of the internet</span>
+    </header>
+    <section class="hero" id="home">
+      <div class="eyebrow">Pick a lane. Have fun.</div>
+      <h1>Your next<br>favorite thing.</h1>
+      <p>Jump into games, visit your favorite social apps, or find something to watch. One simple, searchable starting point.</p>
+      <form class="searchbox" id="search-form" role="search">
+        <label class="sr-only" for="search-input">Search the web</label>
+        <input id="search-input" type="search" placeholder="Search games, shows, or anything…" autocomplete="off">
+        <button type="submit">Search the web ↗</button>
+      </form>
+      <div class="searchhint">Search opens in a new tab using Google. Search and access may be subject to your network's rules.</div>
+    </section>
+
+    <section aria-labelledby="explore-title">
+      <div class="section-head"><h2 id="explore-title">Explore</h2><span id="result-count" aria-live="polite"></span></div>
+      <nav class="filters" aria-label="Filter links">
+        <button class="filter" data-filter="all" aria-pressed="true">Everything</button>
+        <button class="filter" data-filter="games" aria-pressed="false">🎮 Games</button>
+        <button class="filter" data-filter="social" aria-pressed="false">💬 Social</button>
+        <button class="filter" data-filter="watch" aria-pressed="false">🍿 Watch</button>
+        <button class="filter" data-filter="discover" aria-pressed="false">🔎 Discover</button>
+      </nav>
+      <div class="grid" id="cards">
+        <a class="card" style="--card-color:#345d43" href="https://www.crazygames.com/search?q=football%20bros" target="_blank" rel="noopener noreferrer" data-category="games" data-search="football bros sports football" aria-label="Search for Football Bros games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🏈</span><span class="arrow">↗</span></div><h3>Football Bros</h3><p>Find the football game and similar sports picks.</p><span class="tag">Sports · CrazyGames search</span></a>
+        <a class="card" style="--card-color:#604729" href="https://www.crazygames.com/search?q=basketball%20legends" target="_blank" rel="noopener noreferrer" data-category="games" data-search="basketball legends sports basketball" aria-label="Search for Basketball Legends games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🏀</span><span class="arrow">↗</span></div><h3>Basketball Legends</h3><p>Browse basketball games and court-side challenges.</p><span class="tag">Sports · CrazyGames search</span></a>
+        <a class="card" style="--card-color:#594526" href="https://www.crazygames.com/c/sports" target="_blank" rel="noopener noreferrer" data-category="games" data-search="sports games racing soccer basketball" aria-label="Browse sports games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🏆</span><span class="arrow">↗</span></div><h3>Sports & competition</h3><p>Explore soccer, basketball, racing, and more.</p><span class="tag">Games · Sports</span></a>
+        <a class="card" style="--card-color:#3e3a73" href="https://www.crazygames.com/c/arcade" target="_blank" rel="noopener noreferrer" data-category="games" data-search="arcade action casual games" aria-label="Browse arcade games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🕹️</span><span class="arrow">↗</span></div><h3>Arcade</h3><p>Quick rounds, colorful classics, and high scores.</p><span class="tag">Games · Arcade</span></a>
+        <a class="card" style="--card-color:#315c68" href="https://www.crazygames.com/c/puzzle" target="_blank" rel="noopener noreferrer" data-category="games" data-search="puzzle brain logic games" aria-label="Browse puzzle games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🧩</span><span class="arrow">↗</span></div><h3>Puzzles & brain games</h3><p>Take a break with logic, word, and matching games.</p><span class="tag">Games · Puzzles</span></a>
+        <a class="card" style="--card-color:#713b4c" href="https://www.crazygames.com/c/racing" target="_blank" rel="noopener noreferrer" data-category="games" data-search="racing cars driving games" aria-label="Browse racing games on CrazyGames, opens a new tab"><div class="card-top"><span class="icon">🏎️</span><span class="arrow">↗</span></div><h3>Racing</h3><p>Go for a lap, a drift, or a new personal best.</p><span class="tag">Games · Racing</span></a>
+        <a class="card" style="--card-color:#693b68" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" data-category="social" data-search="tiktok video social"><div class="card-top"><span class="icon">🎵</span><span class="arrow">↗</span></div><h3>TikTok</h3><p>Short-form videos and creators.</p><span class="tag">Social · Official site</span></a>
+        <a class="card" style="--card-color:#62405c" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-category="social" data-search="instagram photos reels social"><div class="card-top"><span class="icon">📸</span><span class="arrow">↗</span></div><h3>Instagram</h3><p>Photos, reels, stories, and messages.</p><span class="tag">Social · Official site</span></a>
+        <a class="card" style="--card-color:#345a79" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" data-category="social" data-search="facebook friends groups social"><div class="card-top"><span class="icon">👥</span><span class="arrow">↗</span></div><h3>Facebook</h3><p>Keep up with friends, groups, and communities.</p><span class="tag">Social · Official site</span></a>
+        <a class="card" style="--card-color:#287477" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" data-category="social" data-search="youtube videos creators social"><div class="card-top"><span class="icon">▶️</span><span class="arrow">↗</span></div><h3>YouTube</h3><p>Videos, music, and creators.</p><span class="tag">Video · Official site</span></a>
+        <a class="card" style="--card-color:#3d5480" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="netflix movies tv shows streaming"><div class="card-top"><span class="icon">🍿</span><span class="arrow">↗</span></div><h3>Netflix</h3><p>Browse the streaming catalog. Subscription may be required.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#335c98" href="https://www.paramountplus.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="paramount plus movies tv shows streaming"><div class="card-top"><span class="icon">⛰️</span><span class="arrow">↗</span></div><h3>Paramount+</h3><p>Explore shows, movies, and live sports.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#54437f" href="https://www.disneyplus.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="disney plus movies tv shows streaming"><div class="card-top"><span class="icon">✨</span><span class="arrow">↗</span></div><h3>Disney+</h3><p>Stories from Disney, Pixar, Marvel, and more.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#534374" href="https://www.max.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="max hbo movies tv shows streaming"><div class="card-top"><span class="icon">🎬</span><span class="arrow">↗</span></div><h3>Max</h3><p>Browse series, films, and documentaries.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#315e70" href="https://www.hulu.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="hulu movies tv shows streaming"><div class="card-top"><span class="icon">📺</span><span class="arrow">↗</span></div><h3>Hulu</h3><p>Find shows, films, and more.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#6b482d" href="https://www.primevideo.com/" target="_blank" rel="noopener noreferrer" data-category="watch" data-search="prime video movies tv shows streaming"><div class="card-top"><span class="icon">📽️</span><span class="arrow">↗</span></div><h3>Prime Video</h3><p>Discover films and series on Prime Video.</p><span class="tag">Watch · Official site</span></a>
+        <a class="card" style="--card-color:#385d78" href="https://www.google.com/" target="_blank" rel="noopener noreferrer" data-category="discover" data-search="google search web"><div class="card-top"><span class="icon">🔎</span><span class="arrow">↗</span></div><h3>Google</h3><p>Search the wider web.</p><span class="tag">Discover · Search</span></a>
+        <a class="card" style="--card-color:#415d39" href="https://www.wikipedia.org/" target="_blank" rel="noopener noreferrer" data-category="discover" data-search="wikipedia encyclopedia learn"><div class="card-top"><span class="icon">📚</span><span class="arrow">↗</span></div><h3>Wikipedia</h3><p>Explore a free, community-built encyclopedia.</p><span class="tag">Discover · Learn</span></a>
+      </div>
+      <div class="empty" id="empty-state">No matching links. Try another search or category.</div>
+    </section>
+    <aside class="notice"><strong>About access:</strong> This page is a directory, not a proxy or filter bypass. It cannot make third-party sites unblockable or override school/network restrictions. External sites may require an account, subscription, or permission to access.</aside>
+    <footer class="footer"><span>Playroom · A simple directory, not affiliated with listed services.</span><span>Use the web responsibly and follow your school's acceptable-use rules.</span></footer>
+  </main>
+  <script>
+    const input=document.querySelector('#search-input');
+    const cards=[...document.querySelectorAll('.card')];
+    const filters=[...document.querySelectorAll('.filter')];
+    const count=document.querySelector('#result-count');
+    const empty=document.querySelector('#empty-state');
+    let active='all';
+    function update(){const q=input.value.trim().toLowerCase();let shown=0;for(const card of cards){const matchesCategory=active==='all'||card.dataset.category===active;const text=(card.dataset.search+' '+card.innerText).toLowerCase();const matchesText=!q||text.includes(q);const visible=matchesCategory&&matchesText;card.hidden=!visible;if(visible)shown++}count.textContent=`${shown} ${shown===1?'link':'links'}`;empty.style.display=shown?'none':'block'}
+    filters.forEach(button=>button.addEventListener('click',()=>{active=button.dataset.filter;filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));update()}));
+    input.addEventListener('input',update);
+    document.querySelector('#search-form').addEventListener('submit',event=>{event.preventDefault();const query=input.value.trim();if(query)window.open('https://www.google.com/search?q='+encodeURIComponent(query),'_blank','noopener,noreferrer')});
+    update();
+  </script>
+</body>
+</html>
